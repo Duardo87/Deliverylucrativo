@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <div class="urgencia">
+  ⏰ Promoção por tempo limitado — acaba em
+  <span id="contador">10:00</span>
+</div>
+<meta charset="UTF-8">
+<title>Produtos Digitais Lucrativos</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style><div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div>.urgencia {
+  background: #ffe9e9;
+  color: #b30000;
+  text-align: center;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 14px;
+}
+<script>let tempo=600; // 10 minutos
+
+setInterval(()=> {
+    let minutos=Math.floor(tempo / 60);
+    let segundos=tempo % 60;
+    
+    document.getElementById("contador").innerText=minutos + ":" + (segundos < 10 ? "0" : "") + segundos;
+    
+    if (tempo > 0) tempo--;
+  }
+  
+  , 1000);
+</script>body {
+  margin:0;
+  font-family: -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  background:#f4f6f8;
+  color:#222;
+}
+header {
+  background: linear-gradient(135deg,#0f0f0f,#1c1c1c);
+  color:#fff;
+  padding:35px 20px;
+  text-align:center;
+}
+header h1 {
+  margin:0;
+  font-size:28px;
+}
+header p {
+  margin-top:8px;
+  font-size:15px;
+  opacity:.85;
+}
+.container {
+  max-width:720px;
+  margin:auto;
+  padding:20px;
+}
+.produto {
+  background:#fff;
+  border-radius:12px;
+  padding:18px;
+  margin-bottom:18px;
+  box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+.produto h2 {
+  margin:0 0 6px;
+  font-size:20px;
+}
+.produto p {
+  margin:0 0 10px;
+  font-size:14px;
+  color:#555;
+}
+.preco {
+  font-size:22px;
+  font-weight:bold;
+  color:#0a7c2f;
+}
+.btn {
+  display:block;
+  margin-top:14px;
+  padding:14px;
+  text-align:center;
+  background:#25D366;
+  color:#fff;
+  text-decoration:none;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:600;
+}
+.btn:hover {
+  background:#1fb357;
+}
+.kit {
+  border:2px solid #25D366;
+}
+.prova {
+  font-size:13px;
+  color:#666;
+  background:#f1f1f1;
+  padding:10px;
+  border-radius:8px;
+  margin-top:10px;
+}
+footer {
+  background:#111;
+  color:#bbb;
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+}
+footer span {
+  display:block;
+  margin-top:6px;
+  color:#25D366;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>📦 Produtos Digitais Lucrativos</h1>
+  <p>Soluções simples que vendem todos os dias</p>
+</header>
+
+<div class="container">
+
+  <div class="produto">
+    <h2>🍔 Cardápio Lucrativo para Delivery</h2>
+    <p>Monte um cardápio que vende mais sem baixar preço.</p>
+    <div class="preco">R$ 19,90
+    <div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div></div>
+    <div class="prova">⭐⭐⭐⭐⭐ “Depois que mudei o cardápio, comecei a vender todo dia”</div>
+    <a class="btn" href="https://wa.me/5562999193066?text=Quero%20o%20Cardápio%20Lucrativo%20para%20Delivery">
+      Comprar no WhatsApp
+    </a>
+  </div>
+
+  <div class="produto">
+    <h2>💬 Mensagens Prontas para WhatsApp</h2>
+    <p>Copie, cole e venda todos os dias no WhatsApp.</p>
+    <div class="preco">R$ 14,90<div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div></div>
+    <a class="btn" href="https://wa.me/5562999193066?text=Quero%20as%20Mensagens%20Prontas%20para%20WhatsApp">
+      Comprar no WhatsApp
+    </a>
+  </div>
+
+  <div class="produto">
+    <h2>🔥 50 Promoções Prontas para Delivery</h2>
+    <p>Promoções que fazem o cliente comprar agora.</p>
+    <div class="preco">R$ 17,90<div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div></div>
+    <a class="btn" href="https://wa.me/5562999193066?text=Quero%20as%2050%20Promoções%20para%20Delivery">
+      Comprar no WhatsApp
+    </a>
+  </div>
+
+  <div class="produto">
+    <h2>📸 Cardápio Digital para Instagram</h2>
+    <p>Templates profissionais editáveis no Canva.</p>
+    <div class="preco">R$ 29,90<div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div></div>
+    <a class="btn" href="https://wa.me/5562999193066?text=Quero%20o%20Cardápio%20Digital%20para%20Instagram">
+      Comprar no WhatsApp
+    </a>
+  </div>
+
+  <div class="produto kit">
+    <h2>📦 KIT COMPLETO DELIVERY LUCRATIVO</h2>
+    <p>Todos os produtos em um único pacote com desconto.</p>
+    <div class="preco">R$ 49,90<div class="prova">
+  ⭐⭐⭐⭐⭐ Avaliação média dos compradores <br>
+  <small>✔ Compra verificada</small>
+</div></div>
+    <a class="btn" href="https://wa.me/5562999193066?text=Quero%20o%20KIT%20Completo%20Delivery%20Lucrativo">
+      Comprar no WhatsApp
+    </a>
+  <div class="depoimentos">
+  <h3>O que dizem quem já comprou</h3>
+
+<div class="depoimento">
+  <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+  <div>
+    <strong>Carlos M.</strong>
+    <small>Bella massa•Go</small><br>
+    <span>⭐️⭐️⭐️⭐️⭐️</span>
+    <p>“Apliquei o cardápio no mesmo dia e já senti diferença nas vendas.”</p>
+  </div>
+  </p>
+    </div>
+  </div>
+
+<div class="depoimento">
+  <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+  <div>
+    <strong>Matheus </strong>
+    <small>Fabbrica di pizza</small><br>
+    <span>⭐⭐⭐⭐⭐</span>
+    <p>“Comprei o kit completo e realmente ajuda quem tem delivery.”</p>
+  <div class="depoimento">
+  <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png">
+  <div>
+    <strong>Maria.</strong>
+    <small>Sabor Italia</small><br>
+    <span>⭐⭐⭐⭐⭐</span>
+    <p>Me ajudou Bastante super recomendo</p>
+  </div>
+</div>
+  </div>
+</div>
+    </div>
+  </div>
+</div></div>
+
+</div>
+
+<footer>
+  📲 Compra segura • Entrega imediata • Suporte no WhatsApp
+  <span>WhatsApp: (62) 99919-3066</span>
+</footer>
+
+<a href="https://wa.me/5562999193066"
+   class="whatsapp-float"
+   target="_blank">
+  💬
+</a>
+
+<style>
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 6px 15px rgba(0,0,0,.3);
+  z-index: 999;
+}
+.whatsapp-float:hover {
+  background: #1ebe5d;
+}
+</style></body>
+</html>""
