@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin • Bella Massa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loginBox">
+  <h2>Login Admin</h2>
+  <input id="loginPass" type="password" placeholder="Senha">
+  <button onclick="loginAdmin()">Entrar</button>
+</div>
+
+<div id="admin" class="hidden">
+
+  <h2>🏪 Dados da Loja</h2>
+  <input id="storeName" placeholder="Nome da loja">
+  <input id="storePhone" placeholder="WhatsApp">
+  <input id="openTime" type="time">
+  <input id="closeTime" type="time">
+  <input id="deliveryTime" placeholder="Tempo médio (ex: 35–50 min)">
+  <input id="deliveryFee" placeholder="Taxa de entrega">
+  <textarea id="whatsMsg" placeholder="Mensagem fixa no WhatsApp"></textarea>
+  <button onclick="saveStore()">Salvar loja</button>
+  <button onclick="logout()">🚪 Sair</button>
+
+  <hr>
+
+  <h2>📂 Categorias</h2>
+  <input id="catName" placeholder="Nova categoria">
+  <button onclick="addCategory()">Adicionar</button>
+  <div id="catList"></div>
+
+  <hr>
+
+  <h2>🍕 Produtos</h2>
+  <input id="prodName" placeholder="Nome">
+  <input id="prodDesc" placeholder="Descrição">
+  <select id="prodCat"></select>
+  <input id="priceP" placeholder="Preço P">
+  <input id="priceM" placeholder="Preço M">
+  <input id="priceG" placeholder="Preço G">
+  <input id="prodFlavors" placeholder="Máx sabores">
+  <input id="prodImage" type="file" accept="image/*">
+  <button onclick="addProduct()">Adicionar produto</button>
+  <div id="productList"></div>
+
+  <hr>
+
+  <h2>➕ Adicionais</h2>
+  <input id="extraName" placeholder="Nome">
+  <input id="extraPrice" placeholder="Preço">
+  <button onclick="addExtra()">Adicionar</button>
+  <div id="extraList"></div>
+
+  <hr>
+
+  <h2>🥖 Bordas</h2>
+  <input id="borderName" placeholder="Nome">
+  <input id="borderPrice" placeholder="Preço">
+  <button onclick="addBorder()">Adicionar</button>
+  <div id="borderList"></div>
+
+  <hr>
+
+  <h2>🔥 Promoção por Dia</h2>
+  <div id="promoWeek"></div>
+
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>
